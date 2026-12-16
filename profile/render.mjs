@@ -25,18 +25,18 @@ const README_PATH = path.join(ROOT_DIR, 'README.md');
 
 const DEFAULT_COLORS = {
   light: {
-    card: '#F2F7FC',
-    border: '#D2E1F0',
-    text: '#0B1524',
-    secondary: '#4E627A',
-    squares: ['#E2ECF6', '#B6D4F8', '#6CA9F0', '#2171E5', '#0E419C']
+    card: '#FFFFFF',
+    border: '#E5E7EB',
+    text: '#111827',
+    secondary: '#6B7280',
+    squares: ['#E5E7EB', '#D1D5DB', '#9CA3AF', '#4B5563', '#111827']
   },
   dark: {
-    card: '#090F1A',
-    border: '#1B2A42',
-    text: '#F2F7FC',
-    secondary: '#8CA3C0',
-    squares: ['#111C2E', '#123161', '#1851A6', '#257DF2', '#6CB2FF']
+    card: '#0B0C0F',
+    border: '#262B36',
+    text: '#FFFFFF',
+    secondary: '#94A3B8',
+    squares: ['#161920', '#334155', '#64748B', '#CBD5E1', '#FFFFFF']
   }
 };
 

@@ -77,10 +77,10 @@
     }
   
   ]]></style>
-  <rect x="0.5" y="0.5" width="1279" height="75" rx="12" fill="#F2F7FC" stroke="#D2E1F0" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="1279" height="75" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
   
-    <rect class="anim-box" style="animation-name:ph-pop-0" x="34" y="32" width="12" height="12" rx="2.5" fill="#B6D4F8" /><rect class="anim-box" style="animation-name:ph-pop-1" x="50" y="32" width="12" height="12" rx="2.5" fill="#6CA9F0" /><rect class="anim-box" style="animation-name:ph-pop-2" x="66" y="32" width="12" height="12" rx="2.5" fill="#2171E5" /><rect class="anim-box" style="animation-name:ph-pop-3" x="82" y="32" width="12" height="12" rx="2.5" fill="#0E419C" /><rect class="anim-box" style="animation-name:ph-pop-4" x="98" y="32" width="12" height="12" rx="2.5" fill="#B6D4F8" /><rect class="anim-box" style="animation-name:ph-pop-5" x="114" y="32" width="12" height="12" rx="2.5" fill="#6CA9F0" />
-    <text x="144" y="43" font-size="16" font-weight="700" fill="#0B1524">Featured Projects</text>
-    <text x="1244" y="43" text-anchor="end" font-size="13" font-weight="400" fill="#4E627A">4 repositories</text>
+    <rect class="anim-box" style="animation-name:ph-pop-0" x="34" y="32" width="12" height="12" rx="2.5" fill="#D1D5DB" /><rect class="anim-box" style="animation-name:ph-pop-1" x="50" y="32" width="12" height="12" rx="2.5" fill="#9CA3AF" /><rect class="anim-box" style="animation-name:ph-pop-2" x="66" y="32" width="12" height="12" rx="2.5" fill="#4B5563" /><rect class="anim-box" style="animation-name:ph-pop-3" x="82" y="32" width="12" height="12" rx="2.5" fill="#111827" /><rect class="anim-box" style="animation-name:ph-pop-4" x="98" y="32" width="12" height="12" rx="2.5" fill="#D1D5DB" /><rect class="anim-box" style="animation-name:ph-pop-5" x="114" y="32" width="12" height="12" rx="2.5" fill="#9CA3AF" />
+    <text x="144" y="43" font-size="16" font-weight="700" fill="#111827">Featured Projects</text>
+    <text x="1244" y="43" text-anchor="end" font-size="13" font-weight="400" fill="#6B7280">4 repositories</text>
   
 </svg>

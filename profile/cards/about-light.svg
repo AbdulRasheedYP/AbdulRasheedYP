@@ -72,48 +72,48 @@
     }
   
   ]]></style>
-  <rect x="0.5" y="0.5" width="1279" height="299" rx="12" fill="#F2F7FC" stroke="#D2E1F0" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="1279" height="299" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
   
     <g>
-      <rect x="34" y="24" width="12" height="12" rx="2" fill="#2171E5" />
-      <rect x="50" y="24" width="12" height="12" rx="2" fill="#6CA9F0" />
-      <rect x="66" y="24" width="12" height="12" rx="2" fill="#B6D4F8" />
-      <text x="92" y="35" font-size="14" font-weight="700" fill="#0B1524">About</text>
-      <text x="152" y="35" font-size="13" font-weight="400" fill="#4E627A">$ git log --graph --oneline -n 4</text>
-      <line x1="34" y1="54" x2="1246" y2="54" stroke="#D2E1F0" stroke-width="1" />
-      <line class="branch-line" x1="56" y1="96" x2="56" y2="252" stroke="#6CA9F0" stroke-width="3" stroke-linecap="round" />
+      <rect x="34" y="24" width="12" height="12" rx="2" fill="#4B5563" />
+      <rect x="50" y="24" width="12" height="12" rx="2" fill="#9CA3AF" />
+      <rect x="66" y="24" width="12" height="12" rx="2" fill="#D1D5DB" />
+      <text x="92" y="35" font-size="14" font-weight="700" fill="#111827">About</text>
+      <text x="152" y="35" font-size="13" font-weight="400" fill="#6B7280">$ git log --graph --oneline -n 4</text>
+      <line x1="34" y1="54" x2="1246" y2="54" stroke="#E5E7EB" stroke-width="1" />
+      <line class="branch-line" x1="56" y1="96" x2="56" y2="252" stroke="#9CA3AF" stroke-width="3" stroke-linecap="round" />
       
       <g class="anim-box" style="animation-name:log-row-0">
-        <rect x="49" y="89" width="14" height="14" rx="3" fill="#2171E5" stroke="#F2F7FC" stroke-width="2" />
-        <text x="84" y="101" font-size="14" font-weight="700" fill="#0E419C">8ddfb25</text>
-        <rect x="156" y="84" width="132" height="22" rx="4" fill="#E2ECF6" stroke="#D2E1F0" stroke-width="1" />
-               <text x="164" y="99" font-size="12" font-weight="700" fill="#0E419C">(HEAD -&gt; main)</text>
-        <text x="298" y="101" font-size="15" font-weight="700" fill="#0B1524">feat: build FastAPI services &amp; RAG pipelines</text>
-        <text x="1244" y="101" text-anchor="end" font-size="13" font-weight="400" fill="#4E627A">Today</text>
+        <rect x="49" y="89" width="14" height="14" rx="3" fill="#4B5563" stroke="#FFFFFF" stroke-width="2" />
+        <text x="84" y="101" font-size="14" font-weight="700" fill="#111827">8ddfb25</text>
+        <rect x="156" y="84" width="132" height="22" rx="4" fill="#E5E7EB" stroke="#E5E7EB" stroke-width="1" />
+               <text x="164" y="99" font-size="12" font-weight="700" fill="#111827">(HEAD -&gt; main)</text>
+        <text x="298" y="101" font-size="15" font-weight="700" fill="#111827">feat: build FastAPI services &amp; RAG pipelines</text>
+        <text x="1244" y="101" text-anchor="end" font-size="13" font-weight="400" fill="#6B7280">Today</text>
       </g>
     
       <g class="anim-box" style="animation-name:log-row-1">
-        <rect x="49" y="141" width="14" height="14" rx="3" fill="#6CA9F0" stroke="#F2F7FC" stroke-width="2" />
-        <text x="84" y="153" font-size="14" font-weight="400" fill="#2171E5">1987ca7</text>
+        <rect x="49" y="141" width="14" height="14" rx="3" fill="#9CA3AF" stroke="#FFFFFF" stroke-width="2" />
+        <text x="84" y="153" font-size="14" font-weight="400" fill="#4B5563">1987ca7</text>
         
-        <text x="162" y="153" font-size="15" font-weight="400" fill="#0B1524">chore: explore agentic workflows &amp; pgvector search</text>
-        <text x="1244" y="153" text-anchor="end" font-size="13" font-weight="400" fill="#4E627A">This week</text>
+        <text x="162" y="153" font-size="15" font-weight="400" fill="#111827">chore: explore agentic workflows &amp; pgvector search</text>
+        <text x="1244" y="153" text-anchor="end" font-size="13" font-weight="400" fill="#6B7280">This week</text>
       </g>
     
       <g class="anim-box" style="animation-name:log-row-2">
-        <rect x="49" y="193" width="14" height="14" rx="3" fill="#6CA9F0" stroke="#F2F7FC" stroke-width="2" />
-        <text x="84" y="205" font-size="14" font-weight="400" fill="#2171E5">51340ec</text>
+        <rect x="49" y="193" width="14" height="14" rx="3" fill="#9CA3AF" stroke="#FFFFFF" stroke-width="2" />
+        <text x="84" y="205" font-size="14" font-weight="400" fill="#4B5563">51340ec</text>
         
-        <text x="162" y="205" font-size="15" font-weight="400" fill="#0B1524">release: ship JobPilot AI &amp; Travel Planning Agent</text>
-        <text x="1244" y="205" text-anchor="end" font-size="13" font-weight="400" fill="#4E627A">Last month</text>
+        <text x="162" y="205" font-size="15" font-weight="400" fill="#111827">release: ship JobPilot AI &amp; Travel Planning Agent</text>
+        <text x="1244" y="205" text-anchor="end" font-size="13" font-weight="400" fill="#6B7280">Last month</text>
       </g>
     
       <g class="anim-box" style="animation-name:log-row-3">
-        <rect x="49" y="245" width="14" height="14" rx="3" fill="#6CA9F0" stroke="#F2F7FC" stroke-width="2" />
-        <text x="84" y="257" font-size="14" font-weight="400" fill="#2171E5">d794be8</text>
+        <rect x="49" y="245" width="14" height="14" rx="3" fill="#9CA3AF" stroke="#FFFFFF" stroke-width="2" />
+        <text x="84" y="257" font-size="14" font-weight="400" fill="#4B5563">d794be8</text>
         
-        <text x="162" y="257" font-size="15" font-weight="400" fill="#0B1524">init: start building full-stack &amp; AI projects</text>
-        <text x="1244" y="257" text-anchor="end" font-size="13" font-weight="400" fill="#4E627A">2024</text>
+        <text x="162" y="257" font-size="15" font-weight="400" fill="#111827">init: start building full-stack &amp; AI projects</text>
+        <text x="1244" y="257" text-anchor="end" font-size="13" font-weight="400" fill="#6B7280">2024</text>
       </g>
     
     </g>

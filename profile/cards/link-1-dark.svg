@@ -65,11 +65,11 @@
     }
   
   ]]></style>
-  <rect x="0.5" y="0.5" width="299" height="103" rx="12" fill="#090F1A" stroke="#1B2A42" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="299" height="103" rx="12" fill="#0B0C0F" stroke="#262B36" stroke-width="1" />
   
     <g class="anim-box" style="animation-name:lk-pop-0">
-      <rect x="22" y="25" width="54" height="54" rx="10" fill="#111C2E" stroke="#1B2A42" stroke-width="1" />
-      <g transform="translate(33, 36) scale(1.3333)" fill="none" stroke="#6CB2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#6CB2FF">
+      <rect x="22" y="25" width="54" height="54" rx="10" fill="#161920" stroke="#262B36" stroke-width="1" />
+      <g transform="translate(33, 36) scale(1.3333)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#FFFFFF">
     <circle cx="12" cy="12" r="9" />
     <ellipse cx="12" cy="12" rx="4" ry="9" />
     <path d="M3.5 9h17" />
@@ -77,9 +77,9 @@
   </g>
     </g>
     <g class="anim-box" style="animation-name:lk-pop-2">
-      <text x="90" y="48" font-size="16" font-weight="700" fill="#F2F7FC">Portfolio</text>
-      <text x="90" y="70" font-size="11.5" font-weight="400" fill="#8CA3C0">abdulrasheedyp.site</text>
+      <text x="90" y="48" font-size="16" font-weight="700" fill="#FFFFFF">Portfolio</text>
+      <text x="90" y="70" font-size="11.5" font-weight="400" fill="#94A3B8">abdulrasheedyp.site</text>
     </g>
-    <rect class="anim-box" style="animation-name:lk-pop-0" x="246" y="18" width="8" height="8" rx="2" fill="#123161" /><rect class="anim-box" style="animation-name:lk-pop-1" x="258" y="18" width="8" height="8" rx="2" fill="#1851A6" /><rect class="anim-box" style="animation-name:lk-pop-2" x="270" y="18" width="8" height="8" rx="2" fill="#257DF2" />
+    <rect class="anim-box" style="animation-name:lk-pop-0" x="246" y="18" width="8" height="8" rx="2" fill="#334155" /><rect class="anim-box" style="animation-name:lk-pop-1" x="258" y="18" width="8" height="8" rx="2" fill="#64748B" /><rect class="anim-box" style="animation-name:lk-pop-2" x="270" y="18" width="8" height="8" rx="2" fill="#CBD5E1" />
   
 </svg>

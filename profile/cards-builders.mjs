@@ -89,9 +89,12 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
 
   const rand = mulberry32(424242);
   const sweepBuckets = 24;
-  const nameLitColor = mode === 'dark' ? theme.squares[4] : theme.squares[3];
+  const nameLitColor = mode === 'dark' ? theme.squares[4] : theme.squares[4];
   const namePeakColor = mode === 'dark' ? mixHex(theme.squares[4], '#FFFFFF', 0.55) : theme.squares[4];
-  const nameFlashColor = mode === 'dark' ? '#FFFFFF' : mixHex(theme.squares[1], '#FFFFFF', 0.55);
+  const nameFlashColor =
+    mode === 'dark'
+      ? (theme.squares[4].toUpperCase() === '#FFFFFF' ? theme.squares[2] : '#FFFFFF')
+      : theme.squares[2];
   const bgRestColor = theme.squares[0];
 
   let nameGridCss = '';
@@ -677,7 +680,10 @@ export async function renderStreakCard(githubData, theme, mode) {
     });
   });
 
-  const streakRingColor = mode === 'dark' ? '#FFFFFF' : theme.text;
+  const streakRingColor =
+    mode === 'dark'
+      ? (theme.squares[4].toUpperCase() === '#FFFFFF' ? theme.squares[2] : '#FFFFFF')
+      : theme.text;
   const streakLitColor = mode === 'dark' ? mixHex(theme.squares[4], '#FFFFFF', 0.25) : theme.squares[4];
 
   let graphSvg = '';
