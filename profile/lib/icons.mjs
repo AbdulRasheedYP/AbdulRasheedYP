@@ -29,6 +29,19 @@ const LINE_ICONS = {
     <path d="M3.5 6.5L12 13l8.5-6.5" />
   `,
   mail: null,
+  llm: `
+    <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3z" />
+    <path d="M5 16l.8 2.2L8 19l-2.2.8L5 22l-.8-2.2L2 19l2.2-.8L5 16z" />
+    <path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14z" />
+  `,
+  rag: `
+    <ellipse cx="8" cy="6" rx="4.5" ry="2.2" />
+    <path d="M3.5 6v6c0 1.2 2 2.2 4.5 2.2s4.5-1 4.5-2.2V6" />
+    <path d="M3.5 9c0 1.2 2 2.2 4.5 2.2s4.5-1 4.5-2.2" />
+    <circle cx="17.5" cy="14.5" r="3.2" />
+    <path d="M20 17l2 2" />
+    <path d="M12.5 8h3l2 3.2" />
+  `,
   code: `
     <path d="M9 8l-4 4 4 4" />
     <path d="M15 8l4 4-4 4" />
@@ -39,6 +52,7 @@ const LINE_ICONS = {
 LINE_ICONS.amazonaws = LINE_ICONS.aws;
 LINE_ICONS.portfolio = LINE_ICONS.globe;
 LINE_ICONS.mail = LINE_ICONS.email;
+LINE_ICONS.llmintegration = LINE_ICONS.llm;
 
 const BRAND_FALLBACK_HEX = {
   aws: '#FF9900',
@@ -47,7 +61,10 @@ const BRAND_FALLBACK_HEX = {
   globe: '#2563EB',
   portfolio: '#2563EB',
   email: '#EA4335',
-  mail: '#EA4335'
+  mail: '#EA4335',
+  llm: '#10B981',
+  llmintegration: '#10B981',
+  rag: '#0EA5E9'
 };
 
 function hexToRgb(hex) {

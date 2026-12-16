@@ -76,12 +76,12 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
   const { grid, cols, rows } = buildPixelTextGrid(config.shortName || config.username, {
     padX: 2,
     padY: 1,
-    minCols: hasPortrait ? 45 : 83
+    minCols: hasPortrait ? 45 : 74
   });
 
   const availW = hasPortrait ? 804 : 1212;
   const nStep = Math.floor(availW / cols);
-  const nCell = Math.max(7, nStep - 2);
+  const nCell = Math.max(7, nStep - 3);
   const nTotalW = cols * nStep - (nStep - nCell);
   const contentX = hasPortrait ? 432 : 34;
   const nX0 = contentX + Math.floor((availW - nTotalW) / 2);
@@ -137,14 +137,14 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
       const sx = nX0 + c * nStep;
       const sy = nY0 + r * nStep;
 
-      baseGridSvg += `<rect class="anim-box" style="animation-name:n-base-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="1.5" fill="${bgRestColor}" opacity="0.42" />`;
+      baseGridSvg += `<rect class="anim-box" style="animation-name:n-base-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="3" fill="${bgRestColor}" opacity="0.42" />`;
 
       if (randLevel > 0) {
-        randGridSvg += `<rect class="anim-box" style="animation-name:n-rand-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="1.5" fill="${theme.squares[randLevel]}" opacity="0" />`;
+        randGridSvg += `<rect class="anim-box" style="animation-name:n-rand-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="3" fill="${theme.squares[randLevel]}" opacity="0" />`;
       }
 
       if (isLit) {
-        litGridSvg += `<rect class="anim-box" style="animation-name:n-lit-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="1.5" fill="${nameLitColor}" opacity="1" />`;
+        litGridSvg += `<rect class="anim-box" style="animation-name:n-lit-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="3" fill="${nameLitColor}" opacity="1" />`;
       }
     }
   }
@@ -315,16 +315,17 @@ export async function renderAboutCard(config, theme) {
  */
 export async function renderStackCard(config, theme, mode) {
   const width = 1280;
-  const height = 344;
-  const tools = (config.stack ?? []).slice(0, 16);
+  const tools = (config.stack ?? []).slice(0, 24);
   const cols = 8;
+  const rows = Math.max(1, Math.ceil(tools.length / cols));
   const tileW = 134;
   const tileH = 108;
   const gapX = 16;
   const gapY = 16;
+  const startY = 76;
+  const height = startY + rows * tileH + Math.max(0, rows - 1) * gapY + 36;
   const gridW = cols * tileW + (cols - 1) * gapX; // 1184
   const startX = Math.floor((width - gridW) / 2);
-  const startY = 76;
 
   let tilesSvg = '';
   let flipCss = '';
@@ -336,12 +337,13 @@ export async function renderStackCard(config, theme, mode) {
     const col = idx % cols;
     const x = startX + col * (tileW + gapX);
     const y = startY + row * (tileH + gapY);
-    const label = truncate(tool.name, 13);
+    const label = truncate(tool.name, 16);
+    const fontSize = label.length > 13 ? '10.8' : '12';
     regText += label;
     boldText += label;
 
-    const t0 = 1 + idx * 1.3;
-    const t1 = t0 + 3.8;
+    const t0 = 1 + idx * 1.1;
+    const t1 = t0 + 3.6;
     flipCss += `
       @keyframes tile-flip-${idx} {
         0%, ${t0.toFixed(2)}% { opacity: 0; transform: perspective(500px) rotateY(90deg) scale(0.84); }
@@ -364,7 +366,7 @@ export async function renderStackCard(config, theme, mode) {
         <rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="10" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1" />
         <rect x="${x + 10}" y="${y + 10}" width="6" height="6" rx="1.5" fill="${accentFill}" />
         ${iconSvg}
-        <text x="${x + tileW / 2}" y="${y + 84}" text-anchor="middle" font-size="12" font-weight="700" fill="${theme.text}">${esc(label)}</text>
+        <text x="${x + tileW / 2}" y="${y + 84}" text-anchor="middle" font-size="${fontSize}" font-weight="700" fill="${theme.text}">${esc(label)}</text>
       </g>
     `;
   });
