@@ -40,14 +40,15 @@ function mixHex(hexA, hexB, t) {
 }
 
 /**
- * 1. Header card (1280x420)
+ * 1. Header card (1280x360 full-width name, or 1280x420 if portrait photo is enabled)
  */
 export async function renderHeaderCard(config, theme, mode, portraitGrid) {
+  const hasPortrait = Boolean(portraitGrid);
   const width = 1280;
-  const height = 420;
+  const height = hasPortrait ? 420 : 360;
   const shades = getPortraitShades(theme, mode);
 
-  // Portrait: 40x40 grid on the left
+  // Portrait: 40x40 grid on the left (only when a photo is configured)
   const pSize = 40;
   const pCell = 8;
   const pStep = 9;
@@ -56,32 +57,35 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
   const pSteps = 20;
 
   let portraitSvg = '';
-  for (let y = 0; y < pSize; y += 1) {
-    for (let x = 0; x < pSize; x += 1) {
-      const lum = portraitGrid ? portraitGrid[y][x] : null;
-      const shadeIdx = mapPortraitShadeIndex(lum, mode);
-      const fill = shadeIdx >= 0 ? shades[shadeIdx] : theme.squares[0];
-      const opacity = shadeIdx >= 0 ? '1' : '0.45';
-      const bucket = Math.min(pSteps - 1, Math.floor(((x + y) / ((pSize - 1) * 2)) * pSteps));
-      const rx = pX0 + x * pStep;
-      const ry = pY0 + y * pStep;
-      portraitSvg += `<rect class="anim-box" style="animation-name:p-pop-${bucket}" x="${rx}" y="${ry}" width="${pCell}" height="${pCell}" rx="1.8" fill="${fill}" opacity="${opacity}" />`;
+  if (hasPortrait) {
+    for (let y = 0; y < pSize; y += 1) {
+      for (let x = 0; x < pSize; x += 1) {
+        const lum = portraitGrid[y][x];
+        const shadeIdx = mapPortraitShadeIndex(lum, mode);
+        const fill = shadeIdx >= 0 ? shades[shadeIdx] : theme.squares[0];
+        const opacity = shadeIdx >= 0 ? '1' : '0.45';
+        const bucket = Math.min(pSteps - 1, Math.floor(((x + y) / ((pSize - 1) * 2)) * pSteps));
+        const rx = pX0 + x * pStep;
+        const ry = pY0 + y * pStep;
+        portraitSvg += `<rect class="anim-box" style="animation-name:p-pop-${bucket}" x="${rx}" y="${ry}" width="${pCell}" height="${pCell}" rx="1.8" fill="${fill}" opacity="${opacity}" />`;
+      }
     }
   }
 
-  // Pixel font name grid on the right
+  // Pixel font name grid
   const { grid, cols, rows } = buildPixelTextGrid(config.shortName || config.username, {
     padX: 2,
     padY: 1,
-    minCols: 45
+    minCols: hasPortrait ? 45 : 74
   });
 
-  const availW = 804;
+  const availW = hasPortrait ? 804 : 1212;
   const nStep = Math.floor(availW / cols);
-  const nCell = Math.max(8, nStep - 3);
+  const nCell = Math.max(7, nStep - 3);
   const nTotalW = cols * nStep - (nStep - nCell);
-  const nX0 = 432 + Math.floor((availW - nTotalW) / 2);
-  const nY0 = 44;
+  const contentX = hasPortrait ? 432 : 34;
+  const nX0 = contentX + Math.floor((availW - nTotalW) / 2);
+  const nY0 = hasPortrait ? 44 : 36;
 
   const rand = mulberry32(424242);
   const sweepBuckets = 24;
@@ -145,12 +149,12 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
 
   // Role & location underneath
   const handleText = `@${config.username}`;
-  const roleText = truncate(config.role || '', 62);
+  const roleText = truncate(config.role || '', hasPortrait ? 62 : 90);
   const locationText = truncate(config.location || '', 44);
-  const infoY = nY0 + rows * nStep + 34;
+  const infoY = nY0 + rows * nStep + (hasPortrait ? 34 : 30);
 
   const extraCss = `
-    ${buildPopKeyframes('p-pop', pSteps, { startPct: 0, spanPct: 16, fadePct: 3.5, holdEndPct: 90, clearEndPct: 95, targetOpacity: 1 })}
+    ${hasPortrait ? buildPopKeyframes('p-pop', pSteps, { startPct: 0, spanPct: 16, fadePct: 3.5, holdEndPct: 90, clearEndPct: 95, targetOpacity: 1 }) : ''}
     ${nameGridCss}
     @keyframes hdr-text {
       0%, 14% { opacity: 0; transform: translateY(8px); }
@@ -167,23 +171,27 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
 
   // Location pin line icon (24x24 scaled to 16x16)
   const pinIcon = `
-    <g transform="translate(432, ${infoY + 86}) scale(0.6667)" fill="none" stroke="${theme.squares[3]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(${contentX}, ${infoY + 86}) scale(0.6667)" fill="none" stroke="${theme.squares[3]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
       <circle cx="12" cy="11" r="2.2" />
     </g>
   `;
 
+  const portraitPanel = hasPortrait
+    ? `<rect x="24" y="20" width="379" height="380" rx="10" fill="${theme.card}" stroke="${theme.border}" stroke-width="1" />
+       <g>${portraitSvg}</g>`
+    : '';
+
   const body = `
-    <rect x="24" y="20" width="379" height="380" rx="10" fill="${theme.card}" stroke="${theme.border}" stroke-width="1" />
-    <g>${portraitSvg}</g>
+    ${portraitPanel}
     <g>${nameGridSvg}</g>
     <g class="hdr-meta">
-      <line x1="432" y1="${infoY - 10}" x2="1236" y2="${infoY - 10}" stroke="${theme.border}" stroke-width="1" />
-      <rect x="432" y="${infoY + 6}" width="10" height="10" rx="2" fill="${theme.squares[3]}" />
-      <text x="450" y="${infoY + 15}" font-size="14" font-weight="700" fill="${theme.secondary}">${esc(handleText)}</text>
-      <text x="432" y="${infoY + 52}" font-size="21" font-weight="700" fill="${theme.text}">${esc(roleText)}</text>
+      <line x1="${contentX}" y1="${infoY - 10}" x2="1246" y2="${infoY - 10}" stroke="${theme.border}" stroke-width="1" />
+      <rect x="${contentX}" y="${infoY + 6}" width="10" height="10" rx="2" fill="${theme.squares[3]}" />
+      <text x="${contentX + 18}" y="${infoY + 15}" font-size="14" font-weight="700" fill="${theme.secondary}">${esc(handleText)}</text>
+      <text x="${contentX}" y="${infoY + 52}" font-size="22" font-weight="700" fill="${theme.text}">${esc(roleText)}</text>
       ${pinIcon}
-      <text x="454" y="${infoY + 101}" font-size="14" font-weight="400" fill="${theme.secondary}">${esc(locationText)}</text>
+      <text x="${contentX + 22}" y="${infoY + 101}" font-size="14" font-weight="400" fill="${theme.secondary}">${esc(locationText)}</text>
     </g>
   `;
 

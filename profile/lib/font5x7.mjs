@@ -50,24 +50,37 @@ const GLYPHS = {
  * Build a 2D boolean matrix (rows x cols) representing `text` in a 5x7 pixel font,
  * padded inside a larger contribution-style grid.
  */
-export function buildPixelTextGrid(text, { padX = 2, padY = 2, minCols = 45 } = {}) {
-  const upper = String(text ?? 'USER').toUpperCase().slice(0, 8);
-  const chars = upper.split('').map((ch) => GLYPHS[ch] ?? GLYPHS[' ']);
-  const textCols = chars.length * 5 + Math.max(0, chars.length - 1);
+export function buildPixelTextGrid(text, { padX = 2, padY = 1, minCols = 45, maxChars = 18 } = {}) {
+  const upper = String(text ?? 'USER').toUpperCase().slice(0, maxChars);
+  const tokens = upper.split('');
+  const spaceCols = 3;
+
+  let textCols = 0;
+  tokens.forEach((ch, idx) => {
+    textCols += ch === ' ' ? spaceCols : 5;
+    if (idx < tokens.length - 1) textCols += 1;
+  });
+
   const cols = Math.max(minCols, textCols + padX * 2);
   const rows = 7 + padY * 2;
   const offsetX = Math.floor((cols - textCols) / 2);
 
   const grid = Array.from({ length: rows }, () => Array(cols).fill(false));
-  chars.forEach((glyph, idx) => {
-    const startCol = offsetX + idx * 6;
+  let curCol = offsetX;
+  tokens.forEach((ch) => {
+    if (ch === ' ') {
+      curCol += spaceCols + 1;
+      return;
+    }
+    const glyph = GLYPHS[ch] ?? GLYPHS[' '];
     for (let r = 0; r < 7; r += 1) {
       for (let c = 0; c < 5; c += 1) {
         if (glyph[r][c] === '1') {
-          grid[padY + r][startCol + c] = true;
+          grid[padY + r][curCol + c] = true;
         }
       }
     }
+    curCol += 6;
   });
 
   return { grid, cols, rows };

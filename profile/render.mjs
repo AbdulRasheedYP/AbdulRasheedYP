@@ -139,8 +139,8 @@ async function main() {
 
   const photoPath = config.photo ? path.resolve(ROOT_DIR, config.photo) : null;
   const portraitGrid = photoPath ? await extractPortraitGrid(photoPath, config.photoCrop, 40) : null;
-  if (!portraitGrid) {
-    console.warn('Warning: could not read photo; header portrait will render as empty grid.');
+  if (photoPath && !portraitGrid) {
+    console.warn('Warning: could not read photo; rendering full-width header without portrait.');
   }
 
   await fs.mkdir(CARDS_DIR, { recursive: true });
