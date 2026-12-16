@@ -158,7 +158,7 @@ async function main() {
       ['header', headerSvg],
       ['header-wide', headerSvg],
       ['about', await renderAboutCard(config, theme)],
-      ['stack', await renderStackCard(config, theme)],
+      ['stack', await renderStackCard(config, theme, mode)],
       ['stats', await renderStatsCard(githubData, theme)],
       ['languages', await renderLanguagesCard(githubData, theme, mode)],
       ['streak', await renderStreakCard(githubData, theme, mode)],
@@ -171,7 +171,7 @@ async function main() {
     }
 
     for (let i = 0; i < links.length; i += 1) {
-      outputs.push([`link-${i + 1}`, await renderLinkCard(links[i], i, theme)]);
+      outputs.push([`link-${i + 1}`, await renderLinkCard(links[i], i, theme, mode)]);
     }
 
     await Promise.all(

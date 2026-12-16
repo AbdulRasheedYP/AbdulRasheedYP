@@ -40,6 +40,70 @@ LINE_ICONS.amazonaws = LINE_ICONS.aws;
 LINE_ICONS.portfolio = LINE_ICONS.globe;
 LINE_ICONS.mail = LINE_ICONS.email;
 
+const BRAND_FALLBACK_HEX = {
+  aws: '#FF9900',
+  amazonaws: '#FF9900',
+  linkedin: '#0A66C2',
+  globe: '#2563EB',
+  portfolio: '#2563EB',
+  email: '#EA4335',
+  mail: '#EA4335'
+};
+
+function hexToRgb(hex) {
+  const clean = hex.replace('#', '');
+  return [
+    parseInt(clean.slice(0, 2), 16),
+    parseInt(clean.slice(2, 4), 16),
+    parseInt(clean.slice(4, 6), 16)
+  ];
+}
+
+function rgbToHex([r, g, b]) {
+  return `#${[r, g, b]
+    .map((v) => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0'))
+    .join('')
+    .toUpperCase()}`;
+}
+
+function relativeLuminance([r, g, b]) {
+  const chan = (c) => {
+    const s = c / 255;
+    return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+  };
+  return 0.2126 * chan(r) + 0.7152 * chan(g) + 0.0722 * chan(b);
+}
+
+/**
+ * Resolve the official brand hex color for an icon, keeping readable contrast
+ * on both light and dark square tiles.
+ */
+export function getIconBrandColor(iconKey, mode = 'dark', fallback = 'currentColor') {
+  const normalized = String(iconKey ?? '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const exportName = normalized ? `si${normalized[0].toUpperCase()}${normalized.slice(1)}` : '';
+  const si = exportName ? simpleIcons[exportName] : null;
+
+  let hex = si?.hex ? `#${si.hex}` : BRAND_FALLBACK_HEX[normalized] || null;
+  if (!hex) return fallback;
+
+  // Specific high-contrast dark-mode brand overrides where official hex is very dark
+  if (mode === 'dark') {
+    if (normalized === 'django') return '#44B78B';
+    if (normalized === 'github') return '#FFFFFF';
+  }
+
+  const rgb = hexToRgb(hex);
+  const lum = relativeLuminance(rgb);
+
+  if (mode === 'dark' && lum < 0.12) {
+    return rgbToHex(rgb.map((c) => c + (255 - c) * 0.55));
+  }
+  if (mode === 'light' && lum > 0.56) {
+    return rgbToHex(rgb.map((c) => c * 0.68));
+  }
+  return hex.toUpperCase();
+}
+
 /**
  * Resolve a simple-icons SVG path or fall back to a crisp 24x24 line icon.
  */

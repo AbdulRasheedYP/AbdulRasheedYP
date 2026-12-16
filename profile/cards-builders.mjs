@@ -1,5 +1,5 @@
 import { buildPixelTextGrid } from './lib/font5x7.mjs';
-import { renderIcon } from './lib/icons.mjs';
+import { getIconBrandColor, renderIcon } from './lib/icons.mjs';
 import { getPortraitShades, mapPortraitShadeIndex } from './lib/portrait.mjs';
 import { computeStreaks, formatShortDate } from './lib/sample-data.mjs';
 import {
@@ -313,7 +313,7 @@ export async function renderAboutCard(config, theme) {
 /**
  * 3. Stack card: 8 square tiles per row, flipping in one by one (1280x344)
  */
-export async function renderStackCard(config, theme) {
+export async function renderStackCard(config, theme, mode) {
   const width = 1280;
   const height = 344;
   const tools = (config.stack ?? []).slice(0, 16);
@@ -351,11 +351,12 @@ export async function renderStackCard(config, theme) {
     `;
 
     const accentFill = theme.squares[(idx % 3) + 1];
+    const iconColor = getIconBrandColor(tool.icon || tool.name, mode, theme.text);
     const iconSvg = renderIcon(tool.icon || tool.name, {
       x: x + Math.floor((tileW - 34) / 2),
       y: y + 22,
       size: 34,
-      color: theme.text
+      color: iconColor
     });
 
     tilesSvg += `
@@ -945,7 +946,7 @@ export async function renderProjectCard(project, index, theme) {
 /**
  * 8. Link Button Card (300x104, 23% width)
  */
-export async function renderLinkCard(link, index, theme) {
+export async function renderLinkCard(link, index, theme, mode) {
   const width = 300;
   const height = 104;
   const name = truncate(link.name, 14);
@@ -956,11 +957,12 @@ export async function renderLinkCard(link, index, theme) {
     cornerDots += `<rect class="anim-box" style="animation-name:lk-pop-${i}" x="${246 + i * 12}" y="18" width="8" height="8" rx="2" fill="${theme.squares[Math.min(4, i + 1)]}" />`;
   }
 
+  const iconColor = getIconBrandColor(link.icon || link.name, mode, theme.squares[4]);
   const iconSvg = renderIcon(link.icon || link.name, {
     x: 33,
     y: 36,
     size: 32,
-    color: theme.squares[4]
+    color: iconColor
   });
 
   const extraCss = `
