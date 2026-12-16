@@ -1,4 +1,5 @@
 import { buildPixelTextGrid } from './lib/font5x7.mjs';
+import { buildSolidLetterLayout } from './lib/solidFont.mjs';
 import { getIconBrandColor, renderIcon } from './lib/icons.mjs';
 import { getPortraitShades, mapPortraitShadeIndex } from './lib/portrait.mjs';
 import { computeStreaks, formatShortDate } from './lib/sample-data.mjs';
@@ -72,8 +73,8 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
     }
   }
 
-  // Pixel font name grid
-  const { grid, cols, rows } = buildPixelTextGrid(config.shortName || config.username, {
+  // Contribution grid background + solid continuous letterforms
+  const { cols, rows, letters } = buildSolidLetterLayout(config.shortName || config.username, {
     padX: 2,
     padY: 1,
     minCols: hasPortrait ? 45 : 74
@@ -83,25 +84,29 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
   const nStep = Math.floor(availW / cols);
   const nCell = Math.max(7, nStep - 3);
   const nTotalW = cols * nStep - (nStep - nCell);
+  const nTotalH = rows * nStep - (nStep - nCell);
   const contentX = hasPortrait ? 432 : 34;
   const nX0 = contentX + Math.floor((availW - nTotalW) / 2);
   const nY0 = hasPortrait ? 44 : 36;
 
+  const glyphTargetW = 5 * nStep - (nStep - nCell);
+  const glyphTargetH = 7 * nStep - (nStep - nCell);
+  const scaleX = glyphTargetW / 72;
+  const scaleY = glyphTargetH / 102;
+
   const rand = mulberry32(424242);
   const sweepBuckets = 24;
-  const nameLitColor = mode === 'dark' ? theme.squares[4] : theme.squares[4];
-  const namePeakColor = mode === 'dark' ? mixHex(theme.squares[4], '#FFFFFF', 0.55) : theme.squares[4];
+  const nameLitColor = mode === 'dark' ? '#FFFFFF' : theme.text;
+  const namePeakColor = mode === 'dark' ? '#FFFFFF' : mixHex(theme.text, theme.squares[3], 0.35);
   const nameFlashColor =
     mode === 'dark'
-      ? (theme.squares[4].toUpperCase() === '#FFFFFF' ? theme.squares[2] : '#FFFFFF')
-      : theme.squares[2];
+      ? theme.squares[2]
+      : theme.squares[3];
   const bgRestColor = theme.squares[0];
 
   let nameGridCss = '';
   for (let b = 0; b < sweepBuckets; b += 1) {
     const tCol = 7 + (b / (sweepBuckets - 1)) * 14; // 7% -> 21%
-    const tSweep = 25 + (b / (sweepBuckets - 1)) * 10; // 25% -> 35%
-    const tSweep2 = 58 + (b / (sweepBuckets - 1)) * 10; // 58% -> 68%
     nameGridCss += `
       @keyframes n-base-${b} {
         0%, 1% { opacity: 0; transform: scale(0.4); }
@@ -113,25 +118,41 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
         4%, ${tCol.toFixed(2)}% { opacity: 1; transform: scale(1); }
         ${(tCol + 3).toFixed(2)}%, 100% { opacity: 0; transform: scale(0.6); }
       }
-      @keyframes n-lit-${b} {
-        0%, ${(tCol - 1).toFixed(2)}% { opacity: 0; transform: scale(0.4); fill: ${nameLitColor}; }
-        ${(tCol + 2).toFixed(2)}% { opacity: 1; transform: scale(1.16); fill: ${namePeakColor}; }
-        ${(tCol + 4.5).toFixed(2)}%, ${(tSweep - 1).toFixed(2)}% { opacity: 1; transform: scale(1); fill: ${nameLitColor}; }
-        ${(tSweep + 1.5).toFixed(2)}% { opacity: 1; transform: scale(1.08); fill: ${nameFlashColor}; }
-        ${(tSweep + 4).toFixed(2)}%, ${(tSweep2 - 1).toFixed(2)}% { opacity: 1; transform: scale(1); fill: ${nameLitColor}; }
-        ${(tSweep2 + 1.5).toFixed(2)}% { opacity: 1; transform: scale(1.08); fill: ${nameFlashColor}; }
-        ${(tSweep2 + 4).toFixed(2)}%, 90% { opacity: 1; transform: scale(1); fill: ${nameLitColor}; }
-        95%, 100% { opacity: 0; transform: scale(0.4); fill: ${nameLitColor}; }
-      }
     `;
   }
 
+  letters.forEach((lt, idx) => {
+    const tIn = 7 + lt.colRatio * 14;
+    nameGridCss += `
+      @keyframes n-solid-${idx} {
+        0%, ${(tIn - 1).toFixed(2)}% { opacity: 0; transform: scale(0.92); fill: ${nameLitColor}; }
+        ${(tIn + 2.2).toFixed(2)}% { opacity: 1; transform: scale(1.03); fill: ${namePeakColor}; }
+        ${(tIn + 4.8).toFixed(2)}%, 90% { opacity: 1; transform: scale(1); fill: ${nameLitColor}; }
+        95%, 100% { opacity: 0; transform: scale(0.96); fill: ${nameLitColor}; }
+      }
+    `;
+  });
+
+  const sheenW = Math.round(nTotalW * 0.28);
+  nameGridCss += `
+    @keyframes n-sheen {
+      0%, 23% { opacity: 0; transform: translateX(${-sheenW}px); }
+      25% { opacity: 0.72; }
+      38% { opacity: 0.72; transform: translateX(${nTotalW + sheenW}px); }
+      39%, 56% { opacity: 0; transform: translateX(${-sheenW}px); }
+      58% { opacity: 0.72; }
+      71% { opacity: 0.72; transform: translateX(${nTotalW + sheenW}px); }
+      72%, 100% { opacity: 0; transform: translateX(${nTotalW + sheenW}px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .n-sheen-rect { animation: none !important; opacity: 0 !important; }
+    }
+  `;
+
   let baseGridSvg = '';
   let randGridSvg = '';
-  let litGridSvg = '';
   for (let r = 0; r < rows; r += 1) {
     for (let c = 0; c < cols; c += 1) {
-      const isLit = grid[r][c];
       const bucket = Math.min(sweepBuckets - 1, Math.floor((c / cols) * sweepBuckets));
       const randLevel = Math.floor(rand() * 5);
       const sx = nX0 + c * nStep;
@@ -142,13 +163,35 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
       if (randLevel > 0) {
         randGridSvg += `<rect class="anim-box" style="animation-name:n-rand-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="3" fill="${theme.squares[randLevel]}" opacity="0" />`;
       }
-
-      if (isLit) {
-        litGridSvg += `<rect class="anim-box" style="animation-name:n-lit-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="3" fill="${nameLitColor}" opacity="1" />`;
-      }
     }
   }
-  const nameGridSvg = `${baseGridSvg}${randGridSvg}${litGridSvg}`;
+
+  let solidLettersSvg = '';
+  let clipPathsSvg = '';
+  letters.forEach((lt, idx) => {
+    const lx = nX0 + lt.col * nStep;
+    const ly = nY0 + lt.row * nStep;
+    const tx = `translate(${lx}, ${ly}) scale(${scaleX.toFixed(5)}, ${scaleY.toFixed(5)})`;
+    clipPathsSvg += `<path d="${lt.d}" transform="${tx}" clip-rule="evenodd" />`;
+    solidLettersSvg += `<g transform="${tx}"><path class="anim-box" style="animation-name:n-solid-${idx}" d="${lt.d}" fill-rule="evenodd" fill="${nameLitColor}" opacity="1" /></g>`;
+  });
+
+  const clipId = `hdr-name-clip-${mode}`;
+  const sheenId = `hdr-name-sheen-${mode}`;
+  const sheenOverlaySvg = `
+    <defs>
+      <clipPath id="${clipId}">${clipPathsSvg}</clipPath>
+      <linearGradient id="${sheenId}" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="${nameFlashColor}" stop-opacity="0" />
+        <stop offset="50%" stop-color="${nameFlashColor}" stop-opacity="0.6" />
+        <stop offset="100%" stop-color="${nameFlashColor}" stop-opacity="0" />
+      </linearGradient>
+    </defs>
+    <g clip-path="url(#${clipId})">
+      <rect class="anim-box n-sheen-rect" style="animation-name:n-sheen" x="${nX0}" y="${nY0}" width="${sheenW}" height="${nTotalH}" fill="url(#${sheenId})" opacity="0" />
+    </g>
+  `;
+  const nameGridSvg = `${baseGridSvg}${randGridSvg}${solidLettersSvg}${sheenOverlaySvg}`;
 
   // Role & location underneath
   const handleText = `@${config.username}`;
