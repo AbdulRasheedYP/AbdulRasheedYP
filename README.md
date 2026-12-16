@@ -76,11 +76,11 @@
   <img src="profile/cards/project-3-light.svg" alt="shoedrop-ecommerce: Full-stack footwear store with product variants, inventory tracking, and checkout flows." width="49%" />
 </picture>
 </a>
-<a href="https://github.com/AbdulRasheedYP/portfolio">
+<a href="https://www.abdulrasheedyp.site/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
-  <img src="profile/cards/project-4-light.svg" alt="portfolio: Responsive developer portfolio showcasing interactive projects and backend architecture." width="49%" />
+  <img src="profile/cards/project-4-light.svg" alt="HireD (Private): Enterprise B2B mobility platform managing driver operations, KYC compliance, and fleet workflows." width="49%" />
 </picture>
 </a>
 </p>

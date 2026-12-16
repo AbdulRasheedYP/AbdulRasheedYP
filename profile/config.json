@@ -68,11 +68,11 @@
       "tags": ["Django", "PostgreSQL", "AWS S3"]
     },
     {
-      "name": "portfolio",
-      "url": "https://github.com/AbdulRasheedYP/portfolio",
-      "description": "Responsive developer portfolio showcasing interactive projects and backend architecture.",
-      "language": "TypeScript",
-      "tags": ["React", "Vite", "Tailwind"]
+      "name": "HireD (Private)",
+      "url": "https://www.abdulrasheedyp.site/",
+      "description": "Enterprise B2B mobility platform managing driver operations, KYC compliance, and fleet workflows.",
+      "language": "Python",
+      "tags": ["FastAPI", "PostgreSQL", "AWS S3"]
     }
   ],
   "links": [
