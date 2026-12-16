@@ -26,6 +26,19 @@ const LANGUAGE_COLORS = {
   Java: '#B07219'
 };
 
+function mixHex(hexA, hexB, t) {
+  const a = hexA.replace('#', '');
+  const b = hexB.replace('#', '');
+  const ar = parseInt(a.slice(0, 2), 16);
+  const ag = parseInt(a.slice(2, 4), 16);
+  const ab = parseInt(a.slice(4, 6), 16);
+  const br = parseInt(b.slice(0, 2), 16);
+  const bg = parseInt(b.slice(2, 4), 16);
+  const bb = parseInt(b.slice(4, 6), 16);
+  const ch = (x, y) => Math.max(0, Math.min(255, Math.round(x + (y - x) * t))).toString(16).padStart(2, '0');
+  return `#${ch(ar, br)}${ch(ag, bg)}${ch(ab, bb)}`.toUpperCase();
+}
+
 /**
  * 1. Header card (1280x420)
  */
@@ -73,8 +86,8 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
   const rand = mulberry32(424242);
   const sweepBuckets = 24;
   const nameLitColor = mode === 'dark' ? theme.squares[4] : theme.squares[3];
-  const namePeakColor = mode === 'dark' ? '#FFC2C4' : '#9A0B10';
-  const nameFlashColor = mode === 'dark' ? '#FFFFFF' : '#FFE3DF';
+  const namePeakColor = mode === 'dark' ? mixHex(theme.squares[4], '#FFFFFF', 0.55) : theme.squares[4];
+  const nameFlashColor = mode === 'dark' ? '#FFFFFF' : mixHex(theme.squares[1], '#FFFFFF', 0.55);
   const bgRestColor = theme.squares[0];
 
   let nameGridCss = '';
@@ -656,8 +669,8 @@ export async function renderStreakCard(githubData, theme, mode) {
     });
   });
 
-  const streakRingColor = mode === 'dark' ? '#FFFFFF' : '#1E0B0C';
-  const streakLitColor = mode === 'dark' ? '#FF7578' : '#9A0B10';
+  const streakRingColor = mode === 'dark' ? '#FFFFFF' : theme.text;
+  const streakLitColor = mode === 'dark' ? mixHex(theme.squares[4], '#FFFFFF', 0.25) : theme.squares[4];
 
   let graphSvg = '';
   let streakCss = '';

@@ -87,40 +87,40 @@
     }
   
   ]]></style>
-  <rect x="0.5" y="0.5" width="629" height="239" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="629" height="239" rx="12" fill="#F2F7FC" stroke="#D2E1F0" stroke-width="1" />
   
     
     <g transform="translate(34, 26)">
-      <rect x="0" y="0" width="24" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
-      <rect x="6" y="6" width="5" height="5" rx="1" fill="#E1141A" />
-      <rect x="13" y="6" width="5" height="5" rx="1" fill="#F08A80" />
-      <rect x="6" y="13" width="12" height="5" rx="1" fill="#F7C6BF" />
+      <rect x="0" y="0" width="24" height="24" rx="5" fill="#E2ECF6" stroke="#D2E1F0" stroke-width="1" />
+      <rect x="6" y="6" width="5" height="5" rx="1" fill="#2171E5" />
+      <rect x="13" y="6" width="5" height="5" rx="1" fill="#6CA9F0" />
+      <rect x="6" y="13" width="12" height="5" rx="1" fill="#B6D4F8" />
     </g>
   
-    <rect class="anim-box" style="animation-name:pr-sq-0" x="504" y="24" width="12" height="12" rx="2.5" fill="#F7C6BF" /><rect class="anim-box" style="animation-name:pr-sq-1" x="520" y="24" width="12" height="12" rx="2.5" fill="#F08A80" /><rect class="anim-box" style="animation-name:pr-sq-2" x="536" y="24" width="12" height="12" rx="2.5" fill="#E1141A" /><rect class="anim-box" style="animation-name:pr-sq-3" x="504" y="40" width="12" height="12" rx="2.5" fill="#9A0B10" /><rect class="anim-box" style="animation-name:pr-sq-4" x="520" y="40" width="12" height="12" rx="2.5" fill="#F7C6BF" /><rect class="anim-box" style="animation-name:pr-sq-5" x="536" y="40" width="12" height="12" rx="2.5" fill="#F08A80" />
+    <rect class="anim-box" style="animation-name:pr-sq-0" x="504" y="24" width="12" height="12" rx="2.5" fill="#B6D4F8" /><rect class="anim-box" style="animation-name:pr-sq-1" x="520" y="24" width="12" height="12" rx="2.5" fill="#6CA9F0" /><rect class="anim-box" style="animation-name:pr-sq-2" x="536" y="24" width="12" height="12" rx="2.5" fill="#2171E5" /><rect class="anim-box" style="animation-name:pr-sq-3" x="504" y="40" width="12" height="12" rx="2.5" fill="#0E419C" /><rect class="anim-box" style="animation-name:pr-sq-4" x="520" y="40" width="12" height="12" rx="2.5" fill="#B6D4F8" /><rect class="anim-box" style="animation-name:pr-sq-5" x="536" y="40" width="12" height="12" rx="2.5" fill="#6CA9F0" />
     <g class="pr-content">
-      <text x="70" y="44" font-size="18" font-weight="700" fill="#1E0B0C">jobpilot-ai</text>
-      <text x="588" y="44" text-anchor="end" font-size="16" font-weight="700" fill="#E1141A">-&gt;</text>
-      <line x1="34" y1="68" x2="596" y2="68" stroke="#EAD3CC" stroke-width="1" />
-      <text x="34" y="106" font-size="14" font-weight="400" fill="#7A5E5A">AI career assistant automating resume analysis, skill</text>
-<text x="34" y="130" font-size="14" font-weight="400" fill="#7A5E5A">extraction, and semantic job matching.</text>
+      <text x="70" y="44" font-size="18" font-weight="700" fill="#0B1524">jobpilot-ai</text>
+      <text x="588" y="44" text-anchor="end" font-size="16" font-weight="700" fill="#2171E5">-&gt;</text>
+      <line x1="34" y1="68" x2="596" y2="68" stroke="#D2E1F0" stroke-width="1" />
+      <text x="34" y="106" font-size="14" font-weight="400" fill="#4E627A">AI career assistant automating resume analysis, skill</text>
+<text x="34" y="130" font-size="14" font-weight="400" fill="#4E627A">extraction, and semantic job matching.</text>
       <rect x="34" y="189" width="12" height="12" rx="3" fill="#3572A5" />
-      <text x="54" y="199" font-size="13" font-weight="700" fill="#1E0B0C">Python</text>
+      <text x="54" y="199" font-size="13" font-weight="700" fill="#0B1524">Python</text>
     </g>
     
       <g class="anim-box" style="animation-name:pr-sq-4">
-        <rect x="548" y="182" width="48" height="26" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
-        <text x="572" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">LLM</text>
+        <rect x="548" y="182" width="48" height="26" rx="5" fill="#E2ECF6" stroke="#D2E1F0" stroke-width="1" />
+        <text x="572" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4E627A">LLM</text>
       </g>
     
       <g class="anim-box" style="animation-name:pr-sq-3">
-        <rect x="440" y="182" width="100" height="26" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
-        <text x="490" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">PostgreSQL</text>
+        <rect x="440" y="182" width="100" height="26" rx="5" fill="#E2ECF6" stroke="#D2E1F0" stroke-width="1" />
+        <text x="490" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4E627A">PostgreSQL</text>
       </g>
     
       <g class="anim-box" style="animation-name:pr-sq-2">
-        <rect x="356" y="182" width="76" height="26" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
-        <text x="394" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">FastAPI</text>
+        <rect x="356" y="182" width="76" height="26" rx="5" fill="#E2ECF6" stroke="#D2E1F0" stroke-width="1" />
+        <text x="394" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4E627A">FastAPI</text>
       </g>
     
   

@@ -65,16 +65,16 @@
     }
   
   ]]></style>
-  <rect x="0.5" y="0.5" width="299" height="103" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="299" height="103" rx="12" fill="#F2F7FC" stroke="#D2E1F0" stroke-width="1" />
   
     <g class="anim-box" style="animation-name:lk-pop-0">
-      <rect x="22" y="25" width="54" height="54" rx="10" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
-      <g transform="translate(33, 36) scale(1.3333)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#9A0B10" /></g>
+      <rect x="22" y="25" width="54" height="54" rx="10" fill="#E2ECF6" stroke="#D2E1F0" stroke-width="1" />
+      <g transform="translate(33, 36) scale(1.3333)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#0E419C" /></g>
     </g>
     <g class="anim-box" style="animation-name:lk-pop-2">
-      <text x="90" y="48" font-size="16" font-weight="700" fill="#1E0B0C">Email</text>
-      <text x="90" y="70" font-size="11.5" font-weight="400" fill="#7A5E5A">abdulrasheed5140</text>
+      <text x="90" y="48" font-size="16" font-weight="700" fill="#0B1524">Email</text>
+      <text x="90" y="70" font-size="11.5" font-weight="400" fill="#4E627A">abdulrasheed5140</text>
     </g>
-    <rect class="anim-box" style="animation-name:lk-pop-0" x="246" y="18" width="8" height="8" rx="2" fill="#F7C6BF" /><rect class="anim-box" style="animation-name:lk-pop-1" x="258" y="18" width="8" height="8" rx="2" fill="#F08A80" /><rect class="anim-box" style="animation-name:lk-pop-2" x="270" y="18" width="8" height="8" rx="2" fill="#E1141A" />
+    <rect class="anim-box" style="animation-name:lk-pop-0" x="246" y="18" width="8" height="8" rx="2" fill="#B6D4F8" /><rect class="anim-box" style="animation-name:lk-pop-1" x="258" y="18" width="8" height="8" rx="2" fill="#6CA9F0" /><rect class="anim-box" style="animation-name:lk-pop-2" x="270" y="18" width="8" height="8" rx="2" fill="#2171E5" />
   
 </svg>

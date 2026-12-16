@@ -60,8 +60,8 @@ async function buildHtml() {
       margin: 0;
       padding: 24px;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      background: #1a181a;
-      color: #f3ece7;
+      background: #0d131d;
+      color: #f2f7fc;
     }
     header {
       max-width: 1840px;
@@ -74,16 +74,16 @@ async function buildHtml() {
     }
     .controls { display: flex; gap: 8px; }
     button {
-      background: #2e1a1c;
-      color: #fbf3ec;
-      border: 1px solid #5a0d12;
+      background: #1b2a42;
+      color: #f2f7fc;
+      border: 1px solid #1851a6;
       padding: 8px 14px;
       border-radius: 6px;
       cursor: pointer;
       font-family: inherit;
       font-size: 13px;
     }
-    button.active { background: #e1141a; border-color: #ff5a5e; }
+    button.active { background: #2171e5; border-color: #6cb2ff; }
     .stage {
       max-width: 1840px;
       margin: 0 auto;

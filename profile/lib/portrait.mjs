@@ -43,15 +43,18 @@ function sampleRamp(stopsHex, count) {
  */
 export function getPortraitShades(theme, mode) {
   if (mode === 'dark') {
+    const deepDark = toHex(lerpColor(parseHex(theme.squares[1]), parseHex('#000000'), 0.45));
+    const brightPeak = toHex(lerpColor(parseHex(theme.squares[4]), parseHex('#FFFFFF'), 0.35));
     // Darkest accent (hair/shadows) -> brightest accent highlight (skin highlights)
     return sampleRamp(
-      ['#42080C', theme.squares[1], theme.squares[2], theme.squares[3], theme.squares[4], '#FF9396'],
+      [deepDark, theme.squares[1], theme.squares[2], theme.squares[3], theme.squares[4], brightPeak],
       7
     );
   }
+  const deepInk = toHex(lerpColor(parseHex(theme.squares[4]), parseHex('#000000'), 0.4));
   // Light mode: brightest tint (skin highlights) -> deepest accent (hair/shadows)
   return sampleRamp(
-    [theme.squares[1], theme.squares[2], theme.squares[3], theme.squares[4], '#610609'],
+    [theme.squares[1], theme.squares[2], theme.squares[3], theme.squares[4], deepInk],
     7
   );
 }
