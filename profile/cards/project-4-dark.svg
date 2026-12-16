@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="240" viewBox="0 0 630 240" role="img" aria-label="Project: portfolio">
+  <title>Project: portfolio</title>
+  <style><![CDATA[
+
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url("data:font/woff2;base64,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") format("woff2");
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url("data:font/woff2;base64,d09GMgABAAAAAAZMABAAAAAADEwAAAXwAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhxaBmA/U1RBVEwAgQwRCAqLfIk+CzAAATYCJANcBCAFhCYHIAwHG8YJo6KGUU6tyP7qwDZE88H6hA0ZFhrR+ejEi964tytVGy4RQ6H9YU2ag48RPL9mzvu7SYGQhSESqlUVClDWsgQil7sbsssmsE7eA8NN8jlrT95TrPoltXCVpPum/v4H8Id9taa7Ce+mjIokkvqOD5ErCtu5s/8lWdYVFtg+YBKlm/+FZZmAEHi1376+fXhoTOciGhKRlkkmi9lCE41480giwv8haoiuiRC/adSQfoiRRb16IDLw04sVqA5ICkJRqKyyUFVVobpaQh31hUBVzTUX4ydKtaBYDhVAoKr+xsrtOLl7O5KOgUrE/LlT3ao+M92AzWL7LncEFCMI5AAr7yKdhDg6T4vTHQXSybQYMC3aOVZixGggUYVtGObz1LEAuKS1I1mpPCArRffW4uLLFqljeoLWCkKoLKG+hPbSoU2BdA627EciObWE+nKZkKI2CCSIYrpDWgykHyAhQ32ZQH25w4CmastU1dp8egifoIiEpLRpsxXQ2lzNvNtAbN2K/x564JqrLmt/8pKLLjjnbIHohKigFmxEoOcsTYjHpAWAxqgPSIJgkhRJVHAU7eRGiVpVulXG0zbG4wPtw9RLHf3d7YPt/T0T7SmOstZogAiUPBUoFGbNR+kR1dVmc5pFAyf/ljNCjrLVokaa2mpVA8TvUnrUhQOOErYBRbjC+afG0ENrosiltNq7zIzSkiODBLsIhAhpXgQZrYVI6gdhrhHAaaXPVskBEK6WtCcYW2aIoBzXNMcZ5AiU82PSG9ZjZRsAqbEyfcRf7FGT5TAhb8YFgl5AmAoxNlTaQgxtYEtGEfHZGeKoF1uVu8UwfByElhgngi140gB+xtZhUtdu4iyloTiAZ9FujHBerg1xd8i7yghmuEn+jhtxxl8uUeG+OXwbDObS2a7Pf3iifoX8rqZ9Eh/TDz8eHC9t1PYV5ax5nnlx3pOfvjmGXhcW35aOwQ5kU1E631q5SB5kcNmfSQM3ZjWNugYrqhJzLD46HJqPAMsiMcGk2wiYjZC+Sd9gSWjEAnuYCb77Pqb/pz/6wNHLg7Xo0VqVgsutUKQih0vF+QV+lOgQk1QVNrh3qTghGa+RzxXLZi0Ob9qjz8w66/ki03iPDRqGiCPbmKN+rBRQwAEWzzm8N8JzBFhwYD6Ua1kkxGiME8x95kkGLUZYzLXMh8B/ag/qPI64Uc2oQjryriNv7czi4Vyw/d2IQtoUpk0w95gTNJqBtccyABLYD3GdQ3tDXKcfgsd88udza7D8OQ5BGJ6vgOe0daOdPCubvchr+JcD7s2cRE9qJhw6xeXYheYvTaq/6N8ZIE1+GrmJdj27kwQrbCWRrIRePkLJuM7ezhsokGHmgr3to/KpMZUzbAkuWhkQlTLOMgJisI/FdQ7vDPummOBxL5EN7XLeYIRR2XkH8jLoGWiHlQXSp5vfdVTjRp3HB0l2FZN7tKin4ShEoxr1diOwY7LBLoXJefxykzeK4Na7oCCNPgkZQUBhNMiqj6PHzy6d/Yv+rWYxT6AgoBkIkJXCwrFGTMmYkKlEGEphCYxpKoaJNKVHN7BKVQtKRgcGiken6Gpw/an097eiXW9ztmqQNSodlnU0bxQf6DbmRU/PC4z07eZSR9VQ1LButqvOmA6knlndaJZAGpi/u2KZdVQN/185yz7B08eXz0TbPXn453/TRFqWffkxCBJ675PS4g7p60yQwy43SouZFZACDyjQB1x9GNj6UmgDmQ+OwA5EqAfMfwJ4ItDIBZVdUVz3epmEak7KRF4Fd7zKWGjuLksqu8MyAx1luY5Ws4KmJiqK2murFFTXkBVVdofVUl3Vl1lbVcwVF4WImZSGiAhyM/AK8gtIO8YrbVgSIigmRSYuJo5srLgIDz2vpJRg429166unvvroAwx0S+Lu7qHuYdLihwlWtEfDz985Ii5hVvIslp1Bb+z9Dy8lwKt7hzRbUqqEeLmhmxojIy0gLjkIO89JaYkC8fVy0psEO38vw4Vinbgo6gqjUs+YxcvYxlWEgVB9IypefgYAAA==") format("woff2");
+    }
+  
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .anim-box {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-duration: 12s;
+      animation-iteration-count: infinite;
+      animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    
+    
+      @keyframes pr-sq-0 {
+        0%, 0.00% { opacity: 0; transform: scale(0.25); }
+        4.00%, 90.00% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes pr-sq-1 {
+        0%, 3.20% { opacity: 0; transform: scale(0.25); }
+        7.20%, 90.40% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes pr-sq-2 {
+        0%, 6.40% { opacity: 0; transform: scale(0.25); }
+        10.40%, 90.80% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes pr-sq-3 {
+        0%, 9.60% { opacity: 0; transform: scale(0.25); }
+        13.60%, 91.20% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes pr-sq-4 {
+        0%, 12.80% { opacity: 0; transform: scale(0.25); }
+        16.80%, 91.60% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes pr-sq-5 {
+        0%, 16.00% { opacity: 0; transform: scale(0.25); }
+        20.00%, 92.00% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+    @keyframes pr-body {
+      0%, 4% { opacity: 0; transform: translateY(6px); }
+      14%, 90% { opacity: 1; transform: translateY(0); }
+      95%, 100% { opacity: 0; transform: translateY(4px); }
+    }
+    .pr-content {
+      animation: pr-body 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  
+  ]]></style>
+  <rect x="0.5" y="0.5" width="629" height="239" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+  
+    
+    <g transform="translate(34, 26)">
+      <rect x="0" y="0" width="24" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
+      <rect x="6" y="6" width="5" height="5" rx="1" fill="#E1141A" />
+      <rect x="13" y="6" width="5" height="5" rx="1" fill="#9A1218" />
+      <rect x="6" y="13" width="12" height="5" rx="1" fill="#5A0D12" />
+    </g>
+  
+    <rect class="anim-box" style="animation-name:pr-sq-0" x="504" y="24" width="12" height="12" rx="2.5" fill="#FF5A5E" /><rect class="anim-box" style="animation-name:pr-sq-1" x="520" y="24" width="12" height="12" rx="2.5" fill="#5A0D12" /><rect class="anim-box" style="animation-name:pr-sq-2" x="536" y="24" width="12" height="12" rx="2.5" fill="#9A1218" /><rect class="anim-box" style="animation-name:pr-sq-3" x="504" y="40" width="12" height="12" rx="2.5" fill="#E1141A" /><rect class="anim-box" style="animation-name:pr-sq-4" x="520" y="40" width="12" height="12" rx="2.5" fill="#FF5A5E" /><rect class="anim-box" style="animation-name:pr-sq-5" x="536" y="40" width="12" height="12" rx="2.5" fill="#5A0D12" />
+    <g class="pr-content">
+      <text x="70" y="44" font-size="18" font-weight="700" fill="#FBF3EC">portfolio</text>
+      <text x="588" y="44" text-anchor="end" font-size="16" font-weight="700" fill="#E1141A">-&gt;</text>
+      <line x1="34" y1="68" x2="596" y2="68" stroke="#2E1A1C" stroke-width="1" />
+      <text x="34" y="106" font-size="14" font-weight="400" fill="#A98F8B">Responsive developer portfolio showcasing interactive</text>
+<text x="34" y="130" font-size="14" font-weight="400" fill="#A98F8B">projects and backend architecture.</text>
+      <rect x="34" y="189" width="12" height="12" rx="3" fill="#3178C6" />
+      <text x="54" y="199" font-size="13" font-weight="700" fill="#FBF3EC">TypeScript</text>
+    </g>
+    
+      <g class="anim-box" style="animation-name:pr-sq-4">
+        <rect x="512" y="182" width="84" height="26" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
+        <text x="554" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">Tailwind</text>
+      </g>
+    
+      <g class="anim-box" style="animation-name:pr-sq-3">
+        <rect x="452" y="182" width="52" height="26" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
+        <text x="478" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">Vite</text>
+      </g>
+    
+      <g class="anim-box" style="animation-name:pr-sq-2">
+        <rect x="384" y="182" width="60" height="26" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
+        <text x="414" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">React</text>
+      </g>
+    
+  
+</svg>

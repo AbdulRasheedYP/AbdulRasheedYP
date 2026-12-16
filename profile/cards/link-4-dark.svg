@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="104" viewBox="0 0 300 104" role="img" aria-label="Link: Email">
+  <title>Link: Email</title>
+  <style><![CDATA[
+
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url("data:font/woff2;base64,d09GMgABAAAAAAVcABAAAAAAClAAAAUBAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVF4AdBEICoh4hzoLIAABNgIkAyAEIAWEPgcgDAcbWgjILgbsluMQL0MRQ8VUS6lsPTaalcf5NB7+2+9/+8zMlzuDiScSi/RpakksWX2vgocEJahXqobComv6P+jlv7T9TEUGByDHnPHBVcImz+JkbDS7vZCbFFcqtxEKN3aDU/Q/gDvs/C8sm//7+fq29p15B+BoxqOK+xYVGlVAIxjvR3NTYSTQzgA/yV9qd2CQFvjsVwmMASRZCKEowqBOCFRzlEN2ckQqmKrAqCBQLdMoZWTX3At0IgSZMGdbSQeRVRggXc9TAHaJ0+M49AYBkOh4suHckR0A3mKBZP7z7z7Wv4e0LwDk/n8E0rL0FFhgkhCGJUyRiiVSrrk9CQQ4e5kOIFnCMoUmy0KKCQCBjBQl7kJ6CVKdLY4DxHugx5VtDCIlpDn5MtlSFQv0GGDj5BEQlxwVC3TrR3P0IGN/0z0X2Wm7LdZbV/AkQoxqPE2MmHf9ySCuAcQvAAogmbggZEEytxWNe6TSWjS+cG1ubmZ6G7N435KHSP+gLfo2/bqX10eP0BsLUo0JF/Tua248QqJeH9CbtD5qZYU60OxtzX0BG1UsQ+wE6C0Xjv49rWoaBC016mqs5ioefwDGNDvQG1rV7t830IqxbaCxRyjV3OdIY5cdkmuMLT1pqBmutpcR1YBO1d6tbJs72m5oO1W2aR4+TjEhV1O35MoOZb20Vf3gAfR8+mUDuaX9wcmAnw2blQ312dEZSj7t9UvCUNkDRI8b0gb2Ilo0rRkbY+I06gA02uE+TdvOdHcubeXVkAFjvgz15Yv97rR2nUhs16qPDPXdGt5INjOoqZy4UmsJ0qo5Om/Wl/Gj7EEOIcd7JYc6eto6X8GujiXn4fm5Xuop9QCZl5+PKfhMpT1o2W2ORCLiEZJJbCBYR4YINrYBqwW02+0ImndbRgxKkI2PTfYj83bZh5zNzcflvAbxMD4ngrOHaS20daS1r9+MVyj9JmsfmTMRtGZA/W7WRP8vBzWVlZA1MRpIgo1NkGyyYhIc/U499ObVk2IOW0k7dTHKM4YRg8MEmzDDzA3chiZ21+ezijy8VlN9UgHhZTpvQTmhF1EirStgqqFKSIw1OjLzG5UODe+uzRJSRrK9dWC0vu7dQ36TZUh4HIFJZm6UWvg7KP2/lsa+142LFh7go7oMmZAnsmps0NpZohHaTJkxnDU0TLAw81w6HoG2jmnrH7CSBGPAInxMFm2zWBgEOWD1MUTjsNgEMcFLdbRu7EtZlM+GsuDp5yBwePetiU9rHfvmzF20ZzdsoZHl1cdszZebv52h9sHKTh81TBNTgn9DOMbEuJh8zaZNV6myNu5uSflRfrZLMIDrwHbJzqWjEQAIpG1l3c7vW7LGf09NzT8BP+zAFnqNd/vH/5H/bUmX+gIYlAA0v5yiTzGC/1e1BhCeMdr5FJKR2mQ3qhRGAZmE1fBdjXcPwx5iEPSasoTmOrIoHV7iX0kPczynJ+N8pmfbraEXa7joA2YR0QatUssXjDFtpmzhi/H6MPU3TzAdu4UF0UL4EmgBXnZaTl5uHgkCTgkMMTSvkDixsJCwDgpObkkBtBgNp5g479i+qvXq1KtHD9xaLaVU9wI2a4wAw9jh/bXRD+xkCouYLfZE9VVBd+ivpmpBznGufJRMTJiPkx16FCkpwSMsNgs0b3lVQkTcqC5d3LyjxUk2nezfvqzrgFW7nptskcqTbzS9QCh8Gv6/shwAAA==") format("woff2");
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url("data:font/woff2;base64,d09GMgABAAAAAAPAABAAAAAAB4AAAANlAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwAVBEICoNIgwELFgABNgIkAygEIAWEJgcgDAcbCwbIngXl2NUY8iMRD+S1WcJl2sTdiIfvbb6e+3Yl6+/qGwBkBK7MQVaVGaL2J2XGVQiMfZjKcJfO4/3/93N3pmkk/UxNMf+c7Q1L5iVpaGQ9XRMlaGq2hfZ/WX7h/7mZ9qkA8/oYeBhggr1oLCxdFvWyaN5YdkBHfrRxTaDlpwcW+AkeANzerCWLxNhRTDpSk2RPLxRoApIkZEJNXQgUhhpCWLMuWQS6HCowYebwI9aPnT+JVoGL2LMrgWFSESgmxflbp5aBjgDIATRuqUtCyOTpQLqkRnoiHQA21/lxjD5WgEQHEoY/uGkVgFeNtJLduPlJdiOUI4Hwym/fgdRKP2IkihAaEvoiYizivafmEQFn7ppYJvQQ+iLLhBQ9AQIJop4ukQ6A9B9IyNAXSaAvshVAU0OSGylkwoKVCh2xnKn+cKm6ksUCIu5Q0QMUoC/QDW28jIFAXwBCqgikBdObw8qix4RmWevU5JbvfeLbaH9XltH+tHji44HM7+TkJ7+RiigmP/b1vvPvIoonLnnskzLKrIjOVOpcVqIGufyxy2WprLE/of3VTjirHNgkU5G1LxZPvPa25564Eu2r5ZOXPXbpwI/3Lb4y8PzAbx0rvhl7T9aSuaXK1On0CU6VrLBtm771/kZnBk2X+1vjvEWu2vqxo3NXzZ0ceLz1k1CSlLzjIXB3+4i3L95hZ96OyVOzc997/fapE0b4I7e3M7ZmNw3EtPkypTaydMfo63FFhcGRWHl1S9eQRwb0vxzadahr6MMDBqz4ssnt1rujRt230sdSCxl1Hb1lIQ+wBaRpWe/yPALSvHzpwt0hx3ss+b9Byv6An95vwU9fr/93VqPpcPaXUJdA8HtuOjChbvYagYDiIh1QZ6iClZ+EQTDWDfgRAoXnNbytLqD9MgmlJ2Qi78AlvwuGoV4wabiEmXmOMNcyjjWDhdm6sficoKk/1jVcwh6ait+oJyZ2wa2YsCoGmbBswZSKGQvmzEPiZiB+XRMWrOpJwa3Cqfjhlk0rm9HVswC3CqOnpqejUzoYkpi9OnYOcX6Oi2bo/3xrAG7Nlq6VBKOnZQ9THGBmgAe9rC4mi2ZMacs+fcg83K6PkZ78QpA1PXYaGnMWIPP6JqlNwa3QhGE1FiMZEpJXRQ+E9PtR7fX8aQAA") format("woff2");
+    }
+  
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .anim-box {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-duration: 12s;
+      animation-iteration-count: infinite;
+      animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    
+    
+      @keyframes lk-pop-0 {
+        0%, 6.00% { opacity: 0; transform: scale(0.25); }
+        10.00%, 90.00% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes lk-pop-1 {
+        0%, 10.00% { opacity: 0; transform: scale(0.25); }
+        14.00%, 90.67% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes lk-pop-2 {
+        0%, 14.00% { opacity: 0; transform: scale(0.25); }
+        18.00%, 91.33% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes lk-pop-3 {
+        0%, 18.00% { opacity: 0; transform: scale(0.25); }
+        22.00%, 92.00% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  
+  ]]></style>
+  <rect x="0.5" y="0.5" width="299" height="103" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+  
+    <g class="anim-box" style="animation-name:lk-pop-0">
+      <rect x="22" y="25" width="54" height="54" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
+      <g transform="translate(33, 36) scale(1.3333)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#FF5A5E" /></g>
+    </g>
+    <g class="anim-box" style="animation-name:lk-pop-2">
+      <text x="90" y="48" font-size="16" font-weight="700" fill="#FBF3EC">Email</text>
+      <text x="90" y="70" font-size="11.5" font-weight="400" fill="#A98F8B">abdulrasheed5140</text>
+    </g>
+    <rect class="anim-box" style="animation-name:lk-pop-0" x="246" y="18" width="8" height="8" rx="2" fill="#5A0D12" /><rect class="anim-box" style="animation-name:lk-pop-1" x="258" y="18" width="8" height="8" rx="2" fill="#9A1218" /><rect class="anim-box" style="animation-name:lk-pop-2" x="270" y="18" width="8" height="8" rx="2" fill="#E1141A" />
+  
+</svg>

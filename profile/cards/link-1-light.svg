@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="104" viewBox="0 0 300 104" role="img" aria-label="Link: Portfolio">
+  <title>Link: Portfolio</title>
+  <style><![CDATA[
+
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url("data:font/woff2;base64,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") format("woff2");
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url("data:font/woff2;base64,d09GMgABAAAAAAQEABAAAAAACAAAAAOpAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoQcgz8LGgABNgIkAzAEIAWEJgcgDAcbbwbIPgxwQzYPoDWEpvWUPGJCKGZRWm63sh08v/Ljnrng/2s/9Ny3n/cHAFUcKVTMKhJ4PFkquMqqCgVoRHVZdirJBf5nf+8d5LefZA36Vht4+pwcEpmUVuLGA3A/e8sEicLZxmvd7poOO3T6Rc6PTg81WitpouxseQ8WYEBZEGAAUu3abjqEbBB1a6nXuiR1IWtiVAIjVDhu5svnPyxAfyTF5sv/wjIrLtVf+n+xlsOAB2P8llq0FSrdntItQCGvDUunCAUzAcnENOKYYeyCF3g1AjkAMI6IOI6EUnwPZOoNqxhP9XaoFwAeADrkHlKVn0cOZ3MJaAVaXdYh0IgHhAmTdHgyH4N6IIwAIIlEbPPtQXgt/JEQFvg1wGQ0X1uooWFgSNn68jeZGALwnGa5yO29wv2oqxkq7n4Da9tn0KyGSMJAuUrQrvJmJ5SrALYvZ2MVRUi5ao5YqBgABAyguH0E2wT2BsCAA+WqCJSrtgYo1a6KaWYWEBaTlJH7h6rq/0mO1pQvKRIY3fVPEYAcQDUgA8+AV0WUg5zRP8OYnUhAubQ8KyotrCxr9qG/updz1Swzl8WPu9hM8C6TV5t4sqCCCIa9GvwFhqWC4D1VBufde7akoafLFjFSx4pppOMvJ5wvCT2+v2iLQNYUstzl9JCXX7j0XDy7wZNlH+QZOudt+n97yOItyGV8f5SlKfRvXet/t7+e4adUumw+7TAdJW7/Z1W/Z3ML/fnL6KX54v4Ei8GMI5gZ1w/Hgh5FjZ6fAZcc2aazZ6SbUpsJ0JUqf46XbDH+kTFqgL7Z9VMpecYmLp1qF8JjJo/zWKPHH59Fr1QYYTJFw3BDaOZ2Gdq3z+LwdP/mKaLtnAG3aF/Vxq/awcusTTWI+HK2sBvAFLCOKzWuqQDWC/YfH74l6v+fOPcL8GW/aLD79+nP8QHbjPwmEQMg/Gi/bXZw9yVdVLDTeXiNV8IApq4eQ1BiCrhvAuAzArmnJF4SLbWfY8C7xFE0BT7yMyOp90Em8ZGcPusU6DRDoVpKTaQdSkuQq6SIxEcqIpf9RsU0ggVJcbMSNHJmxYTNc/ELCwrJ0fLLkcqYFZaQZZCUkEQglRSzwMkvIyssKQFBRURFQZnoQziL2Ib2HI+WFG9DC259+WqZpJSyzFWMB3ORvQDCXoG/jQNOMstIivCbnzpJIi8nJCkzyIVeMpCTwmO4SEiCwjrflzeHaF5SHMnolHTFFEYVW9lDqACpfOsePrgBAAA=") format("woff2");
+    }
+  
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .anim-box {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-duration: 12s;
+      animation-iteration-count: infinite;
+      animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    
+    
+      @keyframes lk-pop-0 {
+        0%, 0.00% { opacity: 0; transform: scale(0.25); }
+        4.00%, 90.00% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes lk-pop-1 {
+        0%, 4.00% { opacity: 0; transform: scale(0.25); }
+        8.00%, 90.67% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes lk-pop-2 {
+        0%, 8.00% { opacity: 0; transform: scale(0.25); }
+        12.00%, 91.33% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+
+      @keyframes lk-pop-3 {
+        0%, 12.00% { opacity: 0; transform: scale(0.25); }
+        16.00%, 92.00% { opacity: 1; transform: scale(1); }
+        96.00%, 100% { opacity: 0; transform: scale(0.25); }
+      }
+    
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  
+  ]]></style>
+  <rect x="0.5" y="0.5" width="299" height="103" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1" />
+  
+    <g class="anim-box" style="animation-name:lk-pop-0">
+      <rect x="22" y="25" width="54" height="54" rx="10" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
+      <g transform="translate(33, 36) scale(1.3333)" fill="none" stroke="#9A0B10" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#9A0B10">
+    <circle cx="12" cy="12" r="9" />
+    <ellipse cx="12" cy="12" rx="4" ry="9" />
+    <path d="M3.5 9h17" />
+    <path d="M3.5 15h17" />
+  </g>
+    </g>
+    <g class="anim-box" style="animation-name:lk-pop-2">
+      <text x="90" y="48" font-size="16" font-weight="700" fill="#1E0B0C">Portfolio</text>
+      <text x="90" y="70" font-size="11.5" font-weight="400" fill="#7A5E5A">abdulrasheedyp.site</text>
+    </g>
+    <rect class="anim-box" style="animation-name:lk-pop-0" x="246" y="18" width="8" height="8" rx="2" fill="#F7C6BF" /><rect class="anim-box" style="animation-name:lk-pop-1" x="258" y="18" width="8" height="8" rx="2" fill="#F08A80" /><rect class="anim-box" style="animation-name:lk-pop-2" x="270" y="18" width="8" height="8" rx="2" fill="#E1141A" />
+  
+</svg>

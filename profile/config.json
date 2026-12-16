@@ -1,0 +1,120 @@
+{
+  "username": "AbdulRasheedYP",
+  "shortName": "RASHEED",
+  "role": "Python Backend Developer | Full-Stack & AI Applications",
+  "location": "Kerala, India",
+  "photo": "profile/avatar.jpg",
+  "photoCrop": {
+    "x": 0.16,
+    "y": 0.08,
+    "size": 0.68
+  },
+  "about": [
+    {
+      "message": "feat: build FastAPI services & RAG pipelines",
+      "date": "Today"
+    },
+    {
+      "message": "chore: explore agentic workflows & pgvector search",
+      "date": "This week"
+    },
+    {
+      "message": "release: ship JobPilot AI & Travel Planning Agent",
+      "date": "Last month"
+    },
+    {
+      "message": "init: start building full-stack & AI projects",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "Django", "icon": "django" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "React", "icon": "react" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "SQLAlchemy", "icon": "sqlalchemy" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "AWS", "icon": "amazonaws" },
+    { "name": "Nginx", "icon": "nginx" },
+    { "name": "Pytest", "icon": "pytest" }
+  ],
+  "projects": [
+    {
+      "name": "jobpilot-ai",
+      "url": "https://github.com/AbdulRasheedYP/jobpilot-ai",
+      "description": "AI career assistant automating resume analysis, skill extraction, and semantic job matching.",
+      "language": "Python",
+      "tags": ["FastAPI", "PostgreSQL", "LLM"]
+    },
+    {
+      "name": "Travel-Planning-Agent",
+      "url": "https://github.com/AbdulRasheedYP/Travel-Planning-Agent",
+      "description": "Context-aware AI itinerary planner powered by RAG and live meteorological telemetry.",
+      "language": "Python",
+      "tags": ["Django", "pgvector", "Gemini"]
+    },
+    {
+      "name": "shoedrop-ecommerce",
+      "url": "https://github.com/AbdulRasheedYP/shoedrop-ecommerce",
+      "description": "Full-stack footwear store with product variants, inventory tracking, and checkout flows.",
+      "language": "Python",
+      "tags": ["Django", "PostgreSQL", "AWS S3"]
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/AbdulRasheedYP/portfolio",
+      "description": "Responsive developer portfolio showcasing interactive projects and backend architecture.",
+      "language": "TypeScript",
+      "tags": ["React", "Vite", "Tailwind"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Portfolio",
+      "icon": "globe",
+      "url": "https://www.abdulrasheedyp.site/",
+      "handle": "abdulrasheedyp.site"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/AbdulRasheedYP",
+      "handle": "@AbdulRasheedYP"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/abdulrasheedyp/",
+      "handle": "in/abdulrasheedyp"
+    },
+    {
+      "name": "Email",
+      "icon": "gmail",
+      "url": "mailto:abdulrasheed5140@gmail.com",
+      "handle": "abdulrasheed5140"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
