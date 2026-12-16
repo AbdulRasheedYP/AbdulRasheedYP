@@ -30,9 +30,12 @@ const LINE_ICONS = {
   `,
   mail: null,
   llm: `
-    <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3z" />
-    <path d="M5 16l.8 2.2L8 19l-2.2.8L5 22l-.8-2.2L2 19l2.2-.8L5 16z" />
-    <path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14z" />
+    <rect x="6" y="6" width="12" height="12" rx="2" />
+    <rect x="9.5" y="9.5" width="5" height="5" rx="0.8" />
+    <path d="M9 2v4M12 2v4M15 2v4" />
+    <path d="M9 18v4M12 18v4M15 18v4" />
+    <path d="M2 9h4M2 12h4M2 15h4" />
+    <path d="M18 9h4M18 12h4M18 15h4" />
   `,
   rag: `
     <ellipse cx="8" cy="6" rx="4.5" ry="2.2" />
