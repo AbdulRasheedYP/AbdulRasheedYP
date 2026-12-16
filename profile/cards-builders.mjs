@@ -316,15 +316,15 @@ export async function renderAboutCard(config, theme) {
 export async function renderStackCard(config, theme, mode) {
   const width = 1280;
   const tools = (config.stack ?? []).slice(0, 24);
-  const cols = 6;
+  const cols = 8;
   const rows = Math.max(1, Math.ceil(tools.length / cols));
-  const tileW = 186;
-  const tileH = 136;
-  const gapX = 18;
-  const gapY = 18;
+  const tileW = 134;
+  const tileH = 108;
+  const gapX = 16;
+  const gapY = 16;
   const startY = 76;
   const height = startY + rows * tileH + Math.max(0, rows - 1) * gapY + 36;
-  const gridW = cols * tileW + (cols - 1) * gapX; // 1206
+  const gridW = cols * tileW + (cols - 1) * gapX; // 1184
   const startX = Math.floor((width - gridW) / 2);
 
   let tilesSvg = '';
@@ -338,11 +338,11 @@ export async function renderStackCard(config, theme, mode) {
     const x = startX + col * (tileW + gapX);
     const y = startY + row * (tileH + gapY);
     const label = truncate(tool.name, 16);
-    const fontSize = label.length > 13 ? '12.5' : '14';
+    const fontSize = label.length > 13 ? '10.8' : '12';
     regText += label;
     boldText += label;
 
-    const t0 = 1 + idx * 1.05;
+    const t0 = 1 + idx * 1.1;
     const t1 = t0 + 3.6;
     flipCss += `
       @keyframes tile-flip-${idx} {
@@ -355,18 +355,18 @@ export async function renderStackCard(config, theme, mode) {
     const accentFill = theme.squares[(idx % 3) + 1];
     const iconColor = getIconBrandColor(tool.icon || tool.name, mode, theme.text);
     const iconSvg = renderIcon(tool.icon || tool.name, {
-      x: x + Math.floor((tileW - 44) / 2),
-      y: y + 28,
-      size: 44,
+      x: x + Math.floor((tileW - 34) / 2),
+      y: y + 22,
+      size: 34,
       color: iconColor
     });
 
     tilesSvg += `
       <g class="anim-box" style="animation-name:tile-flip-${idx}">
-        <rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="11" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1" />
-        <rect x="${x + 12}" y="${y + 12}" width="7" height="7" rx="2" fill="${accentFill}" />
+        <rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="10" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1" />
+        <rect x="${x + 10}" y="${y + 10}" width="6" height="6" rx="1.5" fill="${accentFill}" />
         ${iconSvg}
-        <text x="${x + tileW / 2}" y="${y + 104}" text-anchor="middle" font-size="${fontSize}" font-weight="700" fill="${theme.text}">${esc(label)}</text>
+        <text x="${x + tileW / 2}" y="${y + 84}" text-anchor="middle" font-size="${fontSize}" font-weight="700" fill="${theme.text}">${esc(label)}</text>
       </g>
     `;
   });
