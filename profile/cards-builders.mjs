@@ -76,12 +76,12 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
   const { grid, cols, rows } = buildPixelTextGrid(config.shortName || config.username, {
     padX: 2,
     padY: 1,
-    minCols: hasPortrait ? 45 : 74
+    minCols: hasPortrait ? 45 : 83
   });
 
   const availW = hasPortrait ? 804 : 1212;
   const nStep = Math.floor(availW / cols);
-  const nCell = Math.max(7, nStep - 3);
+  const nCell = Math.max(7, nStep - 2);
   const nTotalW = cols * nStep - (nStep - nCell);
   const contentX = hasPortrait ? 432 : 34;
   const nX0 = contentX + Math.floor((availW - nTotalW) / 2);
@@ -137,14 +137,14 @@ export async function renderHeaderCard(config, theme, mode, portraitGrid) {
       const sx = nX0 + c * nStep;
       const sy = nY0 + r * nStep;
 
-      baseGridSvg += `<rect class="anim-box" style="animation-name:n-base-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="3" fill="${bgRestColor}" opacity="0.42" />`;
+      baseGridSvg += `<rect class="anim-box" style="animation-name:n-base-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="1.5" fill="${bgRestColor}" opacity="0.42" />`;
 
       if (randLevel > 0) {
-        randGridSvg += `<rect class="anim-box" style="animation-name:n-rand-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="3" fill="${theme.squares[randLevel]}" opacity="0" />`;
+        randGridSvg += `<rect class="anim-box" style="animation-name:n-rand-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="1.5" fill="${theme.squares[randLevel]}" opacity="0" />`;
       }
 
       if (isLit) {
-        litGridSvg += `<rect class="anim-box" style="animation-name:n-lit-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="3" fill="${nameLitColor}" opacity="1" />`;
+        litGridSvg += `<rect class="anim-box" style="animation-name:n-lit-${bucket}" x="${sx}" y="${sy}" width="${nCell}" height="${nCell}" rx="1.5" fill="${nameLitColor}" opacity="1" />`;
       }
     }
   }
