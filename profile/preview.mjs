@@ -11,6 +11,7 @@ const PORT = Number(process.env.PORT || 4173);
 function buildColumnHtml(mode, config) {
   const projects = (config.projects ?? []).slice(0, 4);
   const links = (config.links ?? []).slice(0, 4);
+  const headerBase = config.photo ? 'header' : 'header-wide';
   const img = (name, width, alt) =>
     `<img src="/profile/cards/${name}-${mode}.svg" alt="${alt}" style="width:${width};height:auto;display:inline-block;vertical-align:top;" />`;
 
@@ -33,7 +34,7 @@ function buildColumnHtml(mode, config) {
   return `
     <section class="readme-pane ${mode}">
       <div class="pane-label">${mode.toUpperCase()} MODE · GitHub README width (896px)</div>
-      <div class="row">${img('header', '100%', 'Header')}</div>
+      <div class="row">${img(headerBase, '100%', 'Header')}</div>
       <div class="row">${img('about', '100%', 'About')}</div>
       <div class="row">${img('stack', '100%', 'Tech Stack')}</div>
       <div class="row">${img('stats', '49%', 'Stats')}${img('languages', '49%', 'Languages')}</div>
@@ -168,7 +169,10 @@ const server = http.createServer(async (req, res) => {
       const safeName = path.basename(reqPath);
       const svgPath = path.join(ROOT_DIR, 'profile', 'cards', safeName);
       const svg = await fs.readFile(svgPath);
-      res.writeHead(200, { 'Content-Type': 'image/svg+xml; charset=utf-8' });
+      res.writeHead(200, {
+        'Content-Type': 'image/svg+xml; charset=utf-8',
+        'Cache-Control': 'no-store'
+      });
       res.end(svg);
       return;
     }

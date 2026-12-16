@@ -51,7 +51,7 @@ function pictureTag({ darkSrc, lightSrc, alt, width }) {
   ].join('\n');
 }
 
-function buildReadme(config, projects, links) {
+function buildReadme(config, projects, links, headerBase = 'header') {
   const name = config.shortName || config.username;
   const fullBlock = (base, alt) =>
     `<p align="center">\n${pictureTag({
@@ -98,7 +98,7 @@ function buildReadme(config, projects, links) {
   });
 
   return [
-    fullBlock('header', `${name} — ${config.role}`),
+    fullBlock(headerBase, `${name} — ${config.role}`),
     '',
     fullBlock('about', `${name} — About git log`),
     '',
@@ -147,13 +147,16 @@ async function main() {
 
   const projects = (config.projects ?? []).slice(0, 4);
   const links = (config.links ?? []).slice(0, 4);
+  const headerBase = portraitGrid ? 'header' : 'header-wide';
   const modes = ['light', 'dark'];
   let writtenCount = 0;
 
   for (const mode of modes) {
     const theme = colors[mode];
+    const headerSvg = await renderHeaderCard(config, theme, mode, portraitGrid);
     const outputs = [
-      ['header', await renderHeaderCard(config, theme, mode, portraitGrid)],
+      ['header', headerSvg],
+      ['header-wide', headerSvg],
       ['about', await renderAboutCard(config, theme)],
       ['stack', await renderStackCard(config, theme)],
       ['stats', await renderStatsCard(githubData, theme)],
@@ -179,7 +182,7 @@ async function main() {
     writtenCount += outputs.length;
   }
 
-  const readme = buildReadme(config, projects, links);
+  const readme = buildReadme(config, projects, links, headerBase);
   await fs.writeFile(README_PATH, readme, 'utf8');
 
   console.log(`Rendered ${writtenCount} SVG cards into profile/cards/ and updated README.md.`);

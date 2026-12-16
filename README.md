@@ -1,8 +1,8 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
-  <img src="profile/cards/header-light.svg" alt="ABDUL RASHEED — Python Backend Developer | Full-Stack &amp; AI Applications" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-wide-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-wide-light.svg" />
+  <img src="profile/cards/header-wide-light.svg" alt="ABDUL RASHEED — Python Backend Developer | Full-Stack &amp; AI Applications" width="100%" />
 </picture>
 </p>
 
