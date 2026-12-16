@@ -278,7 +278,7 @@
       <g class="anim-box" style="animation-name:lang-legend-3">
         <rect x="312" y="228" width="16" height="16" rx="3" fill="#334155" />
         <text x="338" y="241" font-size="14" font-weight="700" fill="#FFFFFF">JavaScript</text>
-        <text x="594" y="241" text-anchor="end" font-size="13.5" font-weight="400" fill="#94A3B8">12.9%</text>
+        <text x="594" y="241" text-anchor="end" font-size="13.5" font-weight="400" fill="#94A3B8">13.2%</text>
         <rect x="312" y="252" width="282" height="5" rx="2" fill="#161920" />
         <rect x="312" y="252" width="37" height="5" rx="2" fill="#334155" />
       </g>
@@ -286,7 +286,7 @@
       <g class="anim-box" style="animation-name:lang-legend-4">
         <rect x="312" y="272" width="16" height="16" rx="3" fill="#94A3B8" />
         <text x="338" y="285" font-size="14" font-weight="700" fill="#FFFFFF">Other</text>
-        <text x="594" y="285" text-anchor="end" font-size="13.5" font-weight="400" fill="#94A3B8">3.0%</text>
+        <text x="594" y="285" text-anchor="end" font-size="13.5" font-weight="400" fill="#94A3B8">2.7%</text>
         <rect x="312" y="296" width="282" height="5" rx="2" fill="#161920" />
         <rect x="312" y="296" width="8" height="5" rx="2" fill="#94A3B8" />
       </g>
