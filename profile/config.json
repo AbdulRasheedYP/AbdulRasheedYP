@@ -46,6 +46,8 @@
     { "name": "Linux", "icon": "linux" },
     { "name": "AWS", "icon": "amazonaws" },
     { "name": "Nginx", "icon": "nginx" },
+    { "name": "CI/CD", "icon": "githubactions" },
+    { "name": "Postman", "icon": "postman" },
     { "name": "Pytest", "icon": "pytest" }
   ],
   "projects": [
